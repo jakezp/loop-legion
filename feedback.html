@@ -31,16 +31,8 @@
 <p class="lead">Thanks for helping test Loop Legion! Honest feedback, even a single sentence, helps us fix bugs and tune the game before public launch.</p>
 
 <div class="card">
-  <h2 style="margin-top:0">1. Leave private feedback on Google Play (fastest)</h2>
-  <p>Open the Loop Legion store page on your Android phone, scroll down to <strong>Private feedback to developer</strong>, and send a short note. It goes straight to us and stays private.</p>
-  <div class="btn-row">
-    <a class="btn" href="https://play.google.com/store/apps/details?id=net.jakezp.looplegion">Open Loop Legion on Google Play</a>
-  </div>
-</div>
-
-<div class="card">
-  <h2 style="margin-top:0">2. Send detailed feedback or a bug report</h2>
-  <p style="margin-bottom:4px">Fill in what you want below and tap <strong>Open in email</strong> (or copy it to paste anywhere).</p>
+  <h2 style="margin-top:0">Send feedback or a bug report</h2>
+  <p style="margin-bottom:4px">Fill in what you want below and tap <strong>Open in email</strong> (or copy it to paste into your own email app).</p>
   <form id="fbForm">
     <label for="category">Topic</label>
     <select id="category">
@@ -126,7 +118,7 @@
     var text = data.subject + '\n\n' + data.body;
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(function () {
-        statusEl.textContent = 'Copied! Paste it into Google Play private feedback or an email to jakezp@gmail.com.';
+        statusEl.textContent = 'Copied! Paste it into an email to jakezp@gmail.com.';
       }, function () {
         statusEl.textContent = 'Could not access clipboard automatically. Please select and copy your message.';
       });
